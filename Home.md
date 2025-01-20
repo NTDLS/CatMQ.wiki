@@ -1,1 +1,1 @@
-Welcome to the CatMQ wiki!
+- [Windows installation instructions](https://github.com/NTDLS/CatMQ/wiki/Windows-installation-instructions)
