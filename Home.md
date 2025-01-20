@@ -1,1 +1,2 @@
 - [Windows installation instructions](https://github.com/NTDLS/CatMQ/wiki/Windows-installation-instructions)
+- [Linux installation instructions](https://github.com/NTDLS/CatMQ/wiki/Linux-installation-instructions)
